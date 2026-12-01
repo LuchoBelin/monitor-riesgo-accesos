@@ -1,0 +1,11 @@
+timestamp,usuario,ip_origen,estado,area
+2026-12-01 08:15:00,jperez,192.168.1.15,SUCCESS,Finanzas
+2026-12-01 08:16:10, mgarcia ,192.168.1.22,success,Contabilidad
+2026-12-01 03:12:45,admin,45.33.22.11,FAILED,Sistemas
+2026-12-01 03:12:47,ADMIN,45.33.22.11,failed,Sistemas
+2026-12-01 03:12:49,admin,45.33.22.11,FAILED,Sistemas
+2026-12-01 03:12:51,admin,45.33.22.11,FAILED,Sistemas
+2026-12-01 10:05:00,clopez,192.168.1.30,SUCCESS,
+,rparedes,192.168.1.40,FAILED,Logistica
+2026-12-01 14:22:10,jperez,192.168.1.15,ERROR_403,Finanzas
+2026-12-01 23:55:00,SOPORTE_TI,185.220.101.4,SUCCESS,Sistemas
